@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0b0f1a;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #11162a;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 50px;
+  gap: 30px;
+  animation: fade 1.5s;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+.big-text {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.scroll {
+  padding: 50px;
+  font-size: 18px;
+}
+
+.box {
+  width: 90%;
+  max-width: 400px;
+  margin: auto;
+  margin-top: 60px;
+  padding: 30px;
+  background: #11162a;
+  border-radius: 15px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  background: #4fc3f7;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
